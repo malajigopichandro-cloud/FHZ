@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+<title>FHZ — Fast Hiring Zone</title>
+<style>
+:root{--gold:#f5bd25;--black:#080808;--ink:#171717;--muted:#666;--line:#e9e9e9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#171717;background:#fff}
+header{background:#050505;color:#fff;border-bottom:1px solid #292929}
+.nav{max-width:1200px;margin:auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+.mark{font-weight:1000;font-style:italic;font-size:34px;letter-spacing:-2px;color:#fff}.mark span{color:var(--gold)}
+.brand-copy{border-left:2px solid var(--gold);padding-left:12px}.brand-copy strong{display:block;font-size:18px;letter-spacing:.5px}.brand-copy strong span{color:var(--gold)}.brand-copy small{color:#ccc;font-size:12px}
+nav{display:flex;gap:25px}nav a{color:#eee;text-decoration:none;font-size:14px}nav a:hover{color:var(--gold)}
+.pill{border:1px solid var(--gold);border-radius:25px;padding:10px 16px;color:#fff;text-decoration:none;font-size:13px}
+.hero{background:radial-gradient(circle at 78% 35%,#3a2a0c 0,#17130b 22%,#080808 58%);color:#fff;padding:65px 22px 30px}
+.hero-inner{max-width:1200px;margin:auto}
+.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.04;max-width:760px;margin:0 0 16px;font-weight:900;letter-spacing:-2px}
+.hero h1 span{color:var(--gold)}.hero p{font-size:18px;color:#ddd;line-height:1.5;margin:0 0 25px}
+.search{display:flex;max-width:850px;background:#fff;border-radius:12px;overflow:hidden;padding:5px;box-shadow:0 10px 35px #0006}
+.search input{min-width:0;flex:1;border:0;padding:15px;font-size:15px;outline:0}.search button{border:0;background:var(--gold);font-weight:800;padding:0 23px;border-radius:8px;font-size:15px}
+.quick{max-width:1200px;margin:28px auto 0;display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.quick button{background:#171717;border:1px solid #383838;border-radius:12px;color:#fff;padding:17px 8px;font-weight:700;cursor:pointer}
+.quick button span{display:block;color:var(--gold);font-size:24px;margin-bottom:7px}
+.trust{background:#101010;color:#fff;border-top:1px solid #8b6b19;padding:17px 22px}
+.trust-inner{max-width:1200px;margin:auto;display:flex;justify-content:space-around;gap:14px;flex-wrap:wrap;font-size:14px}
+.trust b{color:var(--gold)}
+main{max-width:1200px;margin:auto;padding:42px 22px 60px}
+.section-head{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:20px}
+h2{font-size:30px;margin:0}.underline{width:72px;height:4px;background:var(--gold);margin-top:7px}
+.note{background:#fff8df;border:1px solid #f2d77d;padding:13px 15px;border-radius:10px;color:#5e4a0b;font-size:13px;line-height:1.5;margin:0 0 20px}
+.jobs{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.card{border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 5px 18px #00000008}
+.badge{display:inline-block;background:#fff4d1;color:#785500;padding:5px 9px;border-radius:20px;font-size:11px;font-weight:800}
+.card h3{margin:13px 0 8px;font-size:19px}.card p{color:var(--muted);font-size:14px;margin:6px 0}
+.card button{margin-top:13px;width:100%;padding:12px;border:0;border-radius:8px;background:#111;color:#fff;font-weight:700}
+.empty{grid-column:1/-1;border:1px dashed #bbb;border-radius:14px;padding:28px;text-align:center;color:#666}
+footer{background:#080808;color:#bbb;padding:28px 22px;text-align:center;font-size:13px}footer strong{color:var(--gold)}
+@media(max-width:800px){nav{display:none}.quick{grid-template-columns:repeat(3,1fr)}.jobs{grid-template-columns:repeat(2,1fr)}.hero{padding-top:48px}}
+@media(max-width:520px){.nav{padding:13px 15px}.mark{font-size:29px}.brand-copy strong{font-size:14px}.brand-copy small{font-size:10px}.pill{font-size:11px;padding:9px 11px}.hero{padding:42px 16px 24px}.hero h1{font-size:40px;letter-spacing:-1.3px}.hero p{font-size:15px}.search{display:grid;grid-template-columns:1fr}.search input{padding:13px}.search button{padding:14px}.quick{grid-template-columns:repeat(2,1fr);margin-top:20px}.quick button{padding:13px 6px;font-size:13px}main{padding:32px 16px 45px}.jobs{grid-template-columns:1fr}.section-head{align-items:flex-start}h2{font-size:26px}.trust-inner{justify-content:flex-start}}
+</style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class="brand" href="#">
+      <div class="mark">FH<span>Z</span></div>
+      <div class="brand-copy"><strong>FAST HIRING <span>ZONE</span></strong><small>Find Jobs. Build Your Future.</small></div>
+    </a>
+    <nav><a href="#">Home</a><a href="#jobs">Jobs</a><a href="#how">How it works</a><a href="#about">About</a></nav>
+    <a class="pill" href="#jobs">Explore Jobs</a>
+  </div>
+</header>
+<section class="hero">
+  <div class="hero-inner">
+    <h1>Your Dream Job<br>is Just a <span>Click Away!</span></h1>
+    <p>Discover job opportunities in Hyderabad.<br>Start your next career move with <b style="color:#f5bd25">Fast Hiring Zone.</b></p>
+    <div class="search">
+      <input id="searchInput" type="search" placeholder="Search job title or skill (e.g. Technician, Engineer)">
+      <input id="locationInput" type="search" placeholder="Location (e.g. Hyderabad)" aria-label="Location">
+      <button onclick="filterJobs()">Search Jobs →</button>
+    </div>
+  </div>
+  <div class="quick">
+    <button onclick="quickSearch('IT')"><span>▣</span>IT & Software</button>
+    <button onclick="quickSearch('Engineering')"><span>⚙</span>Engineering</button>
+    <button onclick="quickSearch('Manufacturing')"><span>▥</span>Manufacturing</button>
+    <button onclick="quickSearch('Data')"><span>▤</span>Data & Analytics</button>
+    <button onclick="quickSearch('Customer Support')"><span>♧</span>Customer Support</button>
+    <button onclick="quickSearch('Freshers')"><span>✦</span>Freshers</button>
+  </div>
+</section>
+<section class="trust"><div class="trust-inner"><div><b>✓</b> Clear job information</div><div><b>✓</b> Verified listings goal</div><div><b>✓</b> Hyderabad first</div><div><b>✓</b> Built for job seekers</div></div></section>
+<main id="jobs">
+  <div class="section-head"><div><h2>Latest Job Opportunities</h2><div class="underline"></div></div></div>
+  <div class="note"><b>Launch preview:</b> This is the first website version. No live vacancies are being advertised yet. We will publish a job only after checking its source, employer, location and application details.</div>
+  <div class="jobs" id="jobList">
+    <div class="empty">Your first verified Hyderabad vacancies will appear here.<br><br>FHZ is getting ready to connect people with genuine opportunities.</div>
+  </div>
+</main>
+<main id="how" style="padding-top:0">
+  <div class="section-head"><div><h2>How FHZ Works</h2><div class="underline"></div></div></div>
+  <div class="jobs">
+    <div class="card"><span class="badge">01</span><h3>Find a vacancy</h3><p>Search by job title, skill or location.</p></div>
+    <div class="card"><span class="badge">02</span><h3>Check the details</h3><p>Review eligibility, employer information and the original source.</p></div>
+    <div class="card"><span class="badge">03</span><h3>Apply safely</h3><p>Apply through the employer's official link or contact channel.</p></div>
+  </div>
+</main>
+<footer id="about"><strong>FHZ — FAST HIRING ZONE</strong><br>Find Jobs. Build Your Future.<br><br>Launching with Hyderabad opportunities. Always verify a vacancy before sharing personal information or paying any fee.</footer>
+<script>
+function filterJobs(){
+ const q=document.getElementById('searchInput').value.trim();
+ const loc=document.getElementById('locationInput').value.trim();
+ const box=document.getElementById('jobList');
+ box.innerHTML='<div class="empty">No live vacancies have been published yet. FHZ will list opportunities here after verification.</div>';
+ if(q||loc){box.querySelector('.empty').innerHTML='No matching live vacancies yet. Try again later as verified Hyderabad jobs are added.';}
+}
+function quickSearch(term){
+ document.getElementById('searchInput').value=term;
+ document.getElementById('locationInput').value='Hyderabad';
+ filterJobs();
+ document.getElementById('jobs').scrollIntoView({behavior:'smooth'});
+}
+</script>
+</body>
+</html>
